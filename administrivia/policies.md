@@ -24,6 +24,8 @@ I remain wary that LLMs use vastly more energy than traditional web searches, ha
 
 Assignments are handed in through Google Classroom. If you have trouble with the handin system, talk to me or a teaching assistant as soon as possible to get things straightened out.
 
+When handing in a document from your Google Drive (Docs, Sheets, Colaboratory, etc.), be sure to add it from your Drive rather than pasting a link. Otherwise, I might not be able to access the file.
+
 ### Ungrading
 
 The book *[Ungrading](https://wvupressonline.com/ungrading)*, edited by Susan Blum, makes a strong case that grades are counterproductive:
@@ -45,10 +47,10 @@ In light of this, I have joined the growing movement of faculty who do not rely 
 
 Your feedback for each assignment will include one of the following emoji:
 
-⭐️	Above and beyond; did optional challenge problems, code is particularly clean, etc.  
-✅	Complete, passes all tests; this should be the most common "grade"  
-👣	Started; made some nontrivial effort and handed something in  
-❌	Nothing handed in
+⭐️	Above and beyond; did optional challenge problems, code is particularly clean, etc. The threshold here is high, because if most people did it, it wouldn't be above and beyond!  
+✅	Complete, passes all tests; this should be the most common "grade".  
+👣	Started; made some nontrivial effort and handed something in. (For assignments that involve making an appointment, footprints mean you've made the appointment but it hasn't occurred yet.)  
+❌	Nothing handed in.
 
 I do still have to submit grades at the end of the semester. To that end (and, more importantly, to increase communication), we will discuss your progress (in person or in writing) several times over the course of the semester. In these conferences and self-assessments, you will tell me (among other things) [what grade you deserve](https://docs.google.com/document/d/1xXvmiHJB66jHNd4ZFUIw1FyP-7K8a1wr882bVuA3naM/edit?usp=sharing). I reserve the right to override you if you are being far too easy or (more likely) far too hard on yourself, but this is uncommon.
 
@@ -67,7 +69,7 @@ I have several goals in setting a late policy:
 
 Each assignment therefore has a due date (when you should turn it in) and a **_one-week grace period_**. Outside of *extreme* circumstances, you can't turn things in after the grace period.
 
-Some time (hopefully a couple of days) after the due date, I (or a teaching assistant) will give feedback on the assignment. If you still have time before the grace period, you may hand in a revised version. After the grace period ends, we will give feedback again. If you want to talk about additional revisions, or an assignment that you came back to much later, come by lab/office hours.
+Some time (hopefully a couple of days) after the due date, I (or a teaching assistant) will give feedback on the assignment. If you still have time before the grace period, you may hand in a revised version.
 
 | Your Excuse for Missing the Grace Period Deadline | What I'll Say |
 | --- | --- |
